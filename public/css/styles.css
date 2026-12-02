@@ -1,0 +1,62 @@
+body {
+    background-color: #F1F5F1;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #204E3A;
+    margin: 0;
+}
+
+h1 {
+    background-color: #204E3A;
+    color: white;
+    padding: 20px;
+}
+
+form {
+    margin: 15px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #4F8062;
+    border-radius: 5px;
+}
+
+input[name="minLikes"], input[name="maxLikes"] {
+    width: 80px;
+}
+
+button {
+    background-color: #4F8062;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #204E3A;
+}
+
+a {
+    color: #4F8062;
+}
+
+.modal-content {
+    background-color: #F1F5F1;
+    color: #204E3A;
+}
+
+footer {
+    background-color: #204E3A;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+#logo {
+    width: 100px;
+    height: auto;
+}
